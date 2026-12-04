@@ -118,7 +118,7 @@ Four steps: capitation (zero under MSSP Enhanced), shared savings against the be
 Four cases built year by year, each with its own quality and utilization path, plus a sensitivity run on quality score alone.
 
 ![Scenario Analysis Tab](images/scenario_analysis.png)
-
+![Scenario Analysis Tab](images/scenario_analysis1.png)
 ---
 
 ## How it's built
