@@ -58,6 +58,9 @@ The advantage drops 59% from Year 1 to Year 3, and that is while performance hol
 ### 3. The margin gap closes faster than the dollar gap
 
 ![Margin and Advantage Charts](images/margin_charts.png)
+![Margin and Advantage Charts](images/margin_charts1.png)
+![Margin and Advantage Charts](images/margin_charts2.png)
+![Margin and Advantage Charts](images/margin_charts3.png)
 
 FFS margin climbs from 1.60% to 5.35% as the panel grows. VBC margin falls from 9.94% to 8.46% as savings dry up. In Year 1 VBC margin is six times FFS. By Year 3 it is 1.6 times — still ahead, but the gap narrows from 8.34 points to 3.10.
 
