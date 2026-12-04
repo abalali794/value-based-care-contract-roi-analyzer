@@ -139,8 +139,3 @@ Each tab has a helper schedule so formulas stay short and auditable instead of c
 **Key assumptions:** 8,000 patients (60% Medicare/Medicaid), $13,500,000 operating costs, 4% panel growth, 2% medical cost trend, $52,000,000 benchmark, 8% utilization reduction, 82% quality score, $355,000 annual investment. Sharing rates 65% full / 40% partial, gates at 85% and 75%, risk corridors −8% to +15%.
 
 ---
-
-**Abdulrahman Alali**
-MHA, Saint Louis University · MS Finance, Johns Hopkins University
-
-*Illustrative figures for a representative practice. Built to demonstrate modeling method, not to advise on a specific contract.*
